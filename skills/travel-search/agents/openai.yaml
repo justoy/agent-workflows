@@ -1,0 +1,4 @@
+interface:
+  display_name: "Travel Search"
+  short_description: "Search travel providers and compare rates"
+  default_prompt: "Use $travel-search to search hotels for a destination and dates."
